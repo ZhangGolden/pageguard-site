@@ -93,6 +93,11 @@ a:hover {
   text-decoration: none;
 }
 
+.nav-links a.btn-primary,
+.nav-links a.btn-primary:hover {
+  color: #ffffff;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
