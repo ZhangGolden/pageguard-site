@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PageGuard for Confluence</title>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html">
+        <img src="./logo.svg" alt="PageGuard logo" />
+        <span>PageGuard</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">Home</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="doc-header">
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p style="margin:0;color:var(--muted);">Effective Date: December 8, 2026</p>
+    </div>
+  </section>
+
+  <main class="container doc-body">
+    <h2>1. Vendor &amp; Architecture (Zero External Data Egress)</h2>
+    <p>
+      PageGuard for Confluence ("PageGuard") is developed and operated by <strong>Hangzhou Xufei Computer System Co., Ltd.</strong> (Hangzhou, Zhejiang, China). PageGuard is built 100% on Atlassian Forge (<code>nodejs24.x</code>) and meets Atlassian's <strong>Runs on Atlassian</strong> architecture standard. PageGuard declares zero external fetch permissions and does not transmit, copy, or mirror your Confluence page content, user data, or metadata to any external servers or third-party AI APIs.
+    </p>
+
+    <h2>2. Data Stored Inside Atlassian Cloud</h2>
+    <p>PageGuard stores only the governance metadata required to provide approvals, page locks, and hygiene scoring inside Atlassian-managed Forge Key-Value Storage (<code>@forge/kvs</code>):</p>
+    <ul>
+      <li>Confluence page IDs, space IDs, page titles, and version numbers.</li>
+      <li>Approval status, validity/expiration timestamps, and verification dates.</li>
+      <li>Atlassian Account IDs of assigned approvers and audit trail actors (we do not store passwords or payment card details).</li>
+      <li>Organization-level stale/validity policy settings.</li>
+    </ul>
+
+    <h2>3. Data Residency &amp; Third-Party Sub-Processors</h2>
+    <p>
+      Because all PageGuard compute and storage run exclusively on Atlassian Forge infrastructure, your data remains within Atlassian's cloud boundary and inherits your Atlassian Cloud Data Residency configuration. PageGuard uses zero external third-party sub-processors for app runtime data.
+    </p>
+
+    <h2>4. Permissions &amp; User Context</h2>
+    <p>
+      PageGuard accesses Confluence REST APIs strictly using scoped permissions approved during installation and executes lock, unlock, and archive actions under the authenticated user's Atlassian context (<code>asUser</code>).
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Governance metadata is retained while PageGuard is installed on your Confluence site. Uninstalling the app revokes access immediately, and Atlassian Forge automatically purges app-scoped storage according to Atlassian's platform lifecycle policies. For GDPR or data deletion inquiries, contact us via the <a href="./support.html">Support page</a>.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Hangzhou Xufei Computer System Co., Ltd. Built natively on Atlassian Forge.</span>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./support.html">Support &amp; Security</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

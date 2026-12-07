@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="pg-grad" x1="12" y1="8" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0052CC" />
+      <stop offset="100%" stop-color="#0065FF" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#pg-grad)" />
+  <path
+    d="M60 22L89 33V58.5C89 77.2 76.5 92.8 60 98C43.5 92.8 31 77.2 31 58.5V33L60 22Z"
+    fill="#FFFFFF"
+    fill-opacity="0.16"
+    stroke="#FFFFFF"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <rect x="46" y="54" width="28" height="22" rx="5" fill="#FFFFFF" />
+  <path
+    d="M52 54V47C52 42.58 55.58 39 60 39C64.42 39 68 42.58 68 47V54"
+    stroke="#FFFFFF"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M54.5 65L58.5 69L66 61"
+    stroke="#0052CC"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

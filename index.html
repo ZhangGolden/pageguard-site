@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PageGuard for Confluence — Page Approvals, Edit Locking &amp; AI Hygiene</title>
+  <meta name="description" content="Lock approved Confluence pages automatically, enforce review cycles, and clean stale pages poisoning Atlassian Rovo AI search. 100% native Atlassian Forge." />
+  <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html">
+        <img src="./logo.svg" alt="PageGuard logo" />
+        <span>PageGuard</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="./support.html">Support</a>
+        <a class="btn btn-primary" href="#pricing">Try Free 30 Days</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="pill">Runs on Atlassian · 100% Native Forge · Zero External Data Egress</div>
+        <h1>Approve, Lock, and Keep Confluence Pages AI-Ready.</h1>
+        <p class="lead">
+          Prevent accidental edits to approved SOPs and compliance docs, automatically reset approvals when pages change, and purge stale pages polluting Rovo &amp; AI search — without your data ever leaving Atlassian Cloud.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pricing">Start 30-Day Free Trial</a>
+          <a class="btn btn-secondary" href="./support.html">Security &amp; Architecture</a>
+        </div>
+        <div class="trust-strip">
+          <span>✓ Free forever up to 10 users</span>
+          <span>✓ No external servers or third-party tracking</span>
+          <span>✓ Native UI Kit 2 speed</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for teams tired of bloated legacy approval tools</h2>
+          <p>Three focused workflows embedded natively inside every Confluence page and space.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="badge-tag">Approval &amp; Edit Lock</div>
+            <h3>One-Click Approve &amp; Lock</h3>
+            <p>
+              Assign reviewers, set an expiration period (30–365 days), and automatically restrict Confluence page edits strictly to approved owners while keeping read access open.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="badge-tag">Auto-Invalidation</div>
+            <h3>Zero Silent Drift</h3>
+            <p>
+              Whenever an authorized editor publishes a new version, PageGuard automatically flips status to <strong>Needs Re-Approval</strong> and logs the version change in the audit trail.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="badge-tag">AI Search Hygiene</div>
+            <h3>Space Hygiene &amp; Archive</h3>
+            <p>
+              Score every space from 0–100 for AI readiness. Surface stale or expired pages in one dashboard, verify fresh docs in one click, or archive obsolete clutter safely.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why IT &amp; Security Teams Choose Native Forge</h2>
+          <p>Your Confluence pages never leave Atlassian's cloud boundary.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Zero External Egress</h3>
+            <p>
+              PageGuard makes zero outbound HTTP requests to external servers. All governance state and audit trails live inside Atlassian-managed Forge storage (<code>@forge/kvs</code>), honoring your Atlassian Data Residency settings.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Permission-Safe User Context</h3>
+            <p>
+              Page locks, unlocks, and archival run strictly under the logged-in user's Confluence permissions (<code>asUser</code>), preventing self-lockout and respecting space boundaries.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Simple, Transparent Pricing via Atlassian Marketplace</h2>
+          <p>Start with a full-featured 30-day free trial. Free forever for teams up to 10 users.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="badge-tag">Starter</div>
+            <h3>Up to 10 Users</h3>
+            <div class="price-amount">$0</div>
+            <div class="price-sub">Free forever · No credit card</div>
+            <ul class="feature-list">
+              <li>Unlimited page approvals &amp; edit locks</li>
+              <li>Space AI-Readiness Hygiene Dashboard</li>
+              <li>Audit history &amp; daily expiry checks</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="badge-tag">Growing Teams</div>
+            <h3>50 Users</h3>
+            <div class="price-amount">$35<span style="font-size:15px;font-weight:500;color:var(--muted);">/mo</span></div>
+            <div class="price-sub">$0.70 per user / month</div>
+            <ul class="feature-list">
+              <li>Everything in Starter</li>
+              <li>Global cross-space Governance Hub</li>
+              <li>Customizable stale &amp; validity policies</li>
+              <li>Priority email support</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="badge-tag">Scale</div>
+            <h3>250 Users</h3>
+            <div class="price-amount">$140<span style="font-size:15px;font-weight:500;color:var(--muted);">/mo</span></div>
+            <div class="price-sub">$0.56 per user / month · Save 65% vs legacy suites</div>
+            <ul class="feature-list">
+              <li>Everything in Growing Teams</li>
+              <li>Runs on Atlassian zero-egress security</li>
+              <li>SOC2 / ISO-ready page approval logs</li>
+              <li>Dedicated onboarding support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-item">
+          <h3>Does PageGuard send my Confluence pages to third-party servers or external AI APIs?</h3>
+          <p>No. PageGuard executes 100% inside Atlassian Forge with zero external network permissions in its manifest.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>What happens if an approved &amp; locked page needs to be updated later?</h3>
+          <p>Assigned approvers can click "Unlock for Editing" or edit directly; publishing a new version automatically marks the page "Needs Re-Approval" so unreviewed changes never stay marked as approved.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Will PageGuard accidentally lock out the person who approved the page?</h3>
+          <p>Never. PageGuard always includes the approving user and assigned reviewers in the Confluence update restriction list while keeping read access open.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Hangzhou Xufei Computer System Co., Ltd. Built natively on Atlassian Forge.</span>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./support.html">Support &amp; Security</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
